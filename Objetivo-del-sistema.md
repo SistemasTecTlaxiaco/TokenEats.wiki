@@ -1,9 +1,9 @@
-# Tabla del Objetivo del Sistema de Pedidos de Comida en Línea 
+# Objetivos del Sistema de Pedidos de Comida en Línea 
 
-| **Código** | **Objetivo: Sistema de pedidos de comida en línea utilizando Web 3.0**                                                                 | **Estabilidad** | **Comentarios**                                        |
+| **Código** | **Objetivo**                                                                                                                           | **Estabilidad** | **Comentarios**                                        |
 |------------|----------------------------------------------------------------------------------------------------------------------------------------|----------------|--------------------------------------------------------|
-| OBJ–01     |Realizar pedidos de comida en línea con la capacidad de pagar utilizando tokens o criptomonedas. | Alta           | El sistema permite realizar pagos de forma segura mediante blockchain. |
-| OBJ–02     | Implementar un sistema de recompensas basado en tokens, donde los usuarios frecuentes obtienen tokens por cada compra realizada.        | Alta           | Los tokens se usan como incentivo para fomentar la lealtad de los usuarios. |
-| OBJ–03     | Integrar contratos inteligentes para gestionar pedidos, pagos y recompensas de forma segura y transparente.                             | Alta           | Los contratos inteligentes garantizan la transparencia en cada transacción. |
-| OBJ–04     | Proveer una interfaz para que los restaurantes gestionen los pedidos y actualicen su estado en tiempo real, mejorando la eficiencia.     | Media          | Los restaurantes pueden ver y procesar los pedidos en la plataforma. |
-| OBJ–05     | Ofrecer a los usuarios la opción de comprar tokens premium para obtener beneficios adicionales, como entregas prioritarias.              | Media          | Los tokens premium permiten beneficios adicionales a los usuarios. |
+| OBJ–01     | Facilitar la realización de pedidos de comida en línea de manera descentralizada, permitiendo pagos con tokens o criptomonedas.         | Alta           | La plataforma está operativa y permite pagos seguros mediante blockchain. |
+| OBJ–02     | Ofrecer un sistema de recompensas efectivo que entrega tokens a los usuarios frecuentes como incentivo por sus compras.                 | Alta           | El sistema de recompensas fomenta la lealtad de los usuarios, con tokens canjeables. |
+| OBJ–03     | Garantizar la seguridad y transparencia en las transacciones utilizando contratos inteligentes para la gestión de pedidos y pagos.      | Alta           | Las transacciones están aseguradas y transparentes gracias a los contratos inteligentes. |
+| OBJ–04     | Proporcionar una plataforma eficiente para que los restaurantes gestionen los pedidos y actualicen el estado de los mismos en tiempo real. | Media          | Los restaurantes actualizan los pedidos en tiempo real, mejorando la experiencia de usuario. |
+| OBJ–05     | Ofrecer a los usuarios la posibilidad de adquirir tokens premium, lo que les brinda ventajas adicionales como entregas prioritarias.    | Media          | Los usuarios que adquieren tokens premium disfrutan de beneficios exclusivos, como entregas prioritarias. |
