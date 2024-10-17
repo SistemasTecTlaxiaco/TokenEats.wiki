@@ -1,9 +1,30 @@
-# Objetivos del Sistema de Pedidos de Comida en Línea 
+# A.1 Objetivos del sistema
 
-| **Código** | **Objetivo**                                                                                                                           | **Estabilidad** | **Comentarios**                                        |
-|------------|----------------------------------------------------------------------------------------------------------------------------------------|----------------|--------------------------------------------------------|
-| OBJ–01     | Facilitar la realización de pedidos de comida en línea de manera descentralizada, permitiendo pagos con tokens o criptomonedas.         | Alta           | La plataforma está operativa y permite pagos seguros mediante blockchain. |
-| OBJ–02     | Ofrecer un sistema de recompensas efectivo que entrega tokens a los usuarios frecuentes como incentivo por sus compras.                 | Alta           | El sistema de recompensas fomenta la lealtad de los usuarios, con tokens canjeables. |
-| OBJ–03     | Garantizar la seguridad y transparencia en las transacciones utilizando contratos inteligentes para la gestión de pedidos y pagos.      | Alta           | Las transacciones están aseguradas y transparentes gracias a los contratos inteligentes. |
-| OBJ–04     | Proporcionar una plataforma eficiente para que los restaurantes gestionen los pedidos y actualicen el estado de los mismos en tiempo real. | Media          | Los restaurantes actualizan los pedidos en tiempo real, mejorando la experiencia de usuario. |
-| OBJ–05     | Ofrecer a los usuarios la posibilidad de adquirir tokens premium, lo que les brinda ventajas adicionales como entregas prioritarias.    | Media          | Los usuarios que adquieren tokens premium disfrutan de beneficios exclusivos, como entregas prioritarias. |
+## OBJ–01 Gestionar los pedidos de comida
+| **Objetivo**                           | **Descripción**                                                                                                                     | **Estabilidad** | **Comentarios**                       |
+|----------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------|----------------|---------------------------------------|
+| Gestionar los pedidos de comida        | El sistema deberá gestionar los pedidos de comida realizados por los usuarios en la plataforma: adquisiciones, actualizaciones de estado, cancelaciones, etc. | Alta           | Ninguno                               |
+
+---
+
+## OBJ–02 Gestionar a los usuarios y recompensas
+| **Objetivo**                           | **Descripción**                                                                                                                     | **Estabilidad** | **Comentarios**                       |
+|----------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------|----------------|---------------------------------------|
+| Gestionar a los usuarios y recompensas | El sistema deberá gestionar a los usuarios de la plataforma: altas, bajas, modificaciones de datos, historial de compras, acumulación de tokens, recompensas por lealtad, etc. | Alta           | Ninguno                               |
+
+---
+
+## OBJ–03 Gestionar el pago y uso de tokens
+| **Objetivo**                           | **Descripción**                                                                                                                     | **Estabilidad** | **Comentarios**                       |
+|----------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------|----------------|---------------------------------------|
+| Gestionar el pago y uso de tokens      | El sistema deberá gestionar los pagos realizados con tokens o criptomonedas, permitiendo el uso de tokens acumulados para descuentos y ventajas. | Alta           | Ninguno                               |
+
+---
+
+## OBJ–04 Gestionar los restaurantes asociados
+| **Objetivo**                           | **Descripción**                                                                                                                     | **Estabilidad** | **Comentarios**                       |
+|----------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------|----------------|---------------------------------------|
+| Gestionar los restaurantes asociados    | El sistema deberá gestionar los restaurantes asociados a la plataforma: altas, bajas, actualizaciones de menús, tiempos de preparación, gestión de pedidos recibidos, etc. | Alta           | Ninguno                               |
+
+
+
