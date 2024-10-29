@@ -15,7 +15,7 @@
 | **Estabilidad**           | Alta                                                                                                                                                                         |
 | **Comentarios**           | Se espera un incremento en la frecuencia con el crecimiento de la plataforma.                                                                                               |
 
-### Caso de Uso: Realización de Pedido en la Plataforma de Pedidos Web 3.0
+### Realización de Pedido en la Plataforma de Pedidos Web 3.0
 
 | **Campo**                 | **Descripción**                                                                                                                                                               |
 |---------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -33,7 +33,7 @@
 | **Comentarios**           | Se espera un aumento en el uso del sistema a medida que se amplían las opciones de comida y se mejora la experiencia del usuario.                                           |
 
 
-### Caso de Uso: Canjear Tokens por Descuentos en la Plataforma de Pedidos Web 3.0
+### Canjear Tokens por Descuentos en la Plataforma de Pedidos Web 3.0
 
 | **Campo**                 | **Descripción**                                                                                                                                                               |
 |---------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -50,7 +50,7 @@
 | **Estabilidad**           | Media                                                                                                                                                                         |
 | **Comentarios**           | Se espera que los usuarios frecuentes utilicen esta opción con mayor regularidad.                                                                                           |
 
-### Caso de Uso: Monitoreo de Recompensas por Referidos en la Plataforma de Pedidos Web 3.0
+### Monitoreo de Recompensas por Referidos en la Plataforma de Pedidos Web 3.0
 
 | **Campo**                 | **Descripción**                                                                                                                                                               |
 |---------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
