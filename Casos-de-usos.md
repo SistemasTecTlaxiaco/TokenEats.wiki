@@ -1,50 +1,68 @@
-### Caso de Uso: Registro de Usuario en la Plataforma de Pedidos Web 3.0
+### Registro de Usuario en la Plataforma TokenEats
 
-| **Código**               | RF–01 Registro de usuario en la plataforma de pedidos Web 3.0 |
-|--------------------------|-----------------------------------------------------------------------------------------------------|
-| **Objetivos asociados**  | • OBJ–02 Gestionar los usuarios de la plataforma                                                   |
-| **Requisitos asociados** | • RI–01 Almacenamiento de información de usuarios                                                  |
-| **Descripción**          | El sistema debe permitir el registro seguro y descentralizado de nuevos usuarios en la plataforma Web 3.0, garantizando privacidad y almacenamiento de datos en blockchain. |
-| **Precondición**         | El usuario no está registrado en la plataforma.                                                    |
-| **Secuencia Normal**     | **Paso** | **Acción**                                                                              |
-|                          | 1       | El usuario accede a la plataforma de pedidos y selecciona la opción de registro.         |
-|                          | 2       | El sistema solicita datos básicos, como nombre, correo electrónico y dirección de monedero para la recompensa en tokens. |
-|                          | 3       | El usuario proporciona los datos y acepta los términos de privacidad.                    |
-|                          | 4       | El sistema registra los datos en la blockchain y genera un token de identificación para el usuario. |
-|                          | 5       | El sistema confirma el registro y otorga acceso al usuario a las funcionalidades de la plataforma. |
-| **Postcondición**        | El usuario queda registrado en la plataforma y puede realizar pedidos con su cuenta.              |
-| **Excepciones**          | **Paso** | **Acción**                                                                              |
-|                          | 3       | Si el usuario omite algún dato obligatorio, el sistema muestra un mensaje de error y solicita completar todos los campos requeridos. |
-|                          | 5       | Si ocurre un error en el registro en blockchain, el sistema notifica el problema al usuario y le solicita intentar nuevamente más tarde. |
-| **Rendimiento**          | **Paso** | **Cota de tiempo**                                                                      |
-|                          | 4       | 5 segundos                                                                              |
-| **Frecuencia esperada**  | 20 veces/día                                                                                       |
-| **Estabilidad**          | Alta                                                                                               |
-| **Comentarios**          | Se espera un incremento en la frecuencia con el crecimiento de la plataforma.                      |
+| **Campo**                 | **Descripción**                                                                                                                                                               |
+|---------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Código**                | RF–01 Registro de usuario en la plataforma de pedidos Web 3.0                                                                                                                |
+| **Objetivos asociados**   | • OBJ–02 Gestionar los usuarios de la plataforma                                                                                                                             |
+| **Requisitos asociados**  | • RI–01 Almacenamiento de información de usuarios                                                                                                                            |
+| **Descripción**           | El sistema permite el registro seguro y descentralizado de nuevos usuarios en la plataforma Web 3.0, garantizando privacidad y almacenamiento de datos en blockchain.       |
+| **Precondición**          | El usuario no está registrado en la plataforma.                                                                                                                              |
+| **Secuencia Normal**      | 1. El usuario accede a la plataforma de pedidos y selecciona la opción de registro. <br> 2. El sistema solicita datos básicos, como nombre, correo electrónico y dirección de monedero. <br> 3. El usuario proporciona los datos y acepta los términos de privacidad. <br> 4. El sistema registra los datos en la blockchain y genera un token de identificación para el usuario. <br> 5. El sistema confirma el registro y otorga acceso al usuario a las funcionalidades de la plataforma. |
+| **Postcondición**         | El usuario queda registrado en la plataforma y puede realizar pedidos con su cuenta.                                                                                         |
+| **Excepciones**           | 1. Si el usuario omite algún dato obligatorio, el sistema muestra un mensaje de error y solicita completar los campos requeridos. <br> 2. Si ocurre un error en el registro en blockchain, el sistema notifica el problema y solicita intentar nuevamente más tarde. |
+| **Rendimiento**           | Paso 4 - 5 segundos                                                                                                                                                          |
+| **Frecuencia esperada**   | 20 veces/día                                                                                                                                                                 |
+| **Estabilidad**           | Alta                                                                                                                                                                         |
+| **Comentarios**           | Se espera un incremento en la frecuencia con el crecimiento de la plataforma.                                                                                               |
 
----
+### Caso de Uso: Realización de Pedido en la Plataforma de Pedidos Web 3.0
 
-### Caso de Uso: Realizar Pedido en la Plataforma de Pedidos Web 3.0
+| **Campo**                 | **Descripción**                                                                                                                                                               |
+|---------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Código**                | RF–02 Realización de pedido en la plataforma de pedidos Web 3.0                                                                                                            |
+| **Objetivos asociados**   | • OBJ–01 Facilitar la realización de pedidos de comida en línea                                                                                                             |
+| **Requisitos asociados**  | • RI–02 Sistema de pedidos en línea                                                                                                                                         |
+| **Descripción**           | El sistema permite que los usuarios realicen pedidos de comida de manera descentralizada, con opciones de pago en tokens o criptomonedas y seguimiento en tiempo real.      |
+| **Precondición**          | El usuario está registrado y ha iniciado sesión en la plataforma.                                                                                                           |
+| **Secuencia Normal**      | 1. El usuario selecciona los productos de comida y los añade al carrito. <br> 2. El usuario procede a la sección de pago y elige entre criptomonedas o tokens. <br> 3. El sistema verifica la disponibilidad de fondos en la billetera del usuario. <br> 4. El pago se registra en la blockchain y se confirma el pedido. <br> 5. El sistema notifica al usuario que el pedido ha sido confirmado y está en proceso. |
+| **Postcondición**         | El pedido queda registrado y en proceso para ser entregado.                                                                                                                |
+| **Excepciones**           | 1. Si el usuario omite algún dato obligatorio durante el proceso de pago, el sistema muestra un mensaje de error y solicita completar los campos requeridos. <br> 2. Si ocurre un error en el registro del pago en la blockchain, el sistema notifica el problema y solicita intentar nuevamente más tarde. |
+| **Rendimiento**           | Paso 4 - 5 segundos                                                                                                                                                          |
+| **Frecuencia esperada**   | 50 veces/día                                                                                                                                                                 |
+| **Estabilidad**           | Alta                                                                                                                                                                         |
+| **Comentarios**           | Se espera un aumento en el uso del sistema a medida que se amplían las opciones de comida y se mejora la experiencia del usuario.                                           |
 
-| **Código**               | RF–02 Realizar pedido en la plataforma de pedidos Web 3.0                                           |
-|--------------------------|-----------------------------------------------------------------------------------------------------|
-| **Objetivos asociados**  | • OBJ–03 Gestionar pedidos y recompensas                                                            |
-| **Requisitos asociados** | • RI–02 Confirmación y almacenamiento de pedidos                                                   |
-| **Descripción**          | El sistema debe permitir a los usuarios realizar pedidos de manera segura y descentralizada en la plataforma Web 3.0, incluyendo la generación de recompensas en tokens. |
-| **Precondición**         | El usuario debe estar registrado y autenticado en la plataforma.                                   |
-| **Secuencia Normal**     | **Paso** | **Acción**                                                                              |
-|                          | 1       | El usuario selecciona productos de la lista y los añade a su carrito de compras.         |
-|                          | 2       | El usuario revisa el carrito y procede a realizar el pedido.                             |
-|                          | 3       | El sistema solicita la confirmación del pedido y la dirección de entrega.                |
-|                          | 4       | El usuario confirma los detalles y envía el pedido.                                      |
-|                          | 5       | El sistema almacena el pedido en la blockchain, emitiendo una transacción de confirmación. |
-|                          | 6       | El usuario recibe una notificación de confirmación junto con los detalles del pedido y los tokens acumulados. |
-| **Postcondición**        | El pedido queda registrado en la blockchain, y el usuario recibe tokens como recompensa.          |
-| **Excepciones**          | **Paso** | **Acción**                                                                              |
-|                          | 3       | Si falta algún dato en el pedido, el sistema notifica al usuario para completar la información. |
-|                          | 5       | Si hay un error en la transacción, el sistema notifica al usuario y solicita intentarlo nuevamente. |
-| **Rendimiento**          | **Paso** | **Cota de tiempo**                                                                      |
-|                          | 5       | 10 segundos                                                                             |
-| **Frecuencia esperada**  | 50 veces/día                                                                                       |
-| **Estabilidad**          | Alta                                                                                               |
-| **Comentarios**          | A medida que crezca la plataforma, se espera una mayor frecuencia de pedidos.                      |
+
+### Caso de Uso: Canjear Tokens por Descuentos en la Plataforma de Pedidos Web 3.0
+
+| **Campo**                 | **Descripción**                                                                                                                                                               |
+|---------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Código**                | RF–03 Canjear tokens por descuentos                                                                                                                                            |
+| **Objetivos asociados**   | • OBJ–04 Incentivar el uso de tokens por los usuarios                                                                                                                         |
+| **Requisitos asociados**  | • RI–03 Administración de tokens y descuentos                                                                                                                                 |
+| **Descripción**           | El sistema permite a los usuarios canjear tokens acumulados por descuentos en sus pedidos, aplicando los tokens como parte del pago en pedidos futuros.                      |
+| **Precondición**          | El usuario tiene tokens acumulados en su cuenta.                                                                                                                             |
+| **Secuencia Normal**      | 1. El usuario selecciona la opción de canjear tokens al realizar un pedido. <br> 2. El sistema calcula el descuento aplicable basado en la cantidad de tokens. <br> 3. El usuario confirma el uso de tokens y el descuento se aplica al total del pedido. <br> 4. El sistema registra la transacción en blockchain y ajusta el balance de tokens del usuario. <br> 5. El sistema confirma la transacción y muestra el monto final del pedido. |
+| **Postcondición**         | Los tokens son descontados de la cuenta del usuario y el descuento se aplica al pedido.                                                                                       |
+| **Excepciones**           | 1. Si el usuario no tiene suficientes tokens, el sistema muestra un mensaje indicando la cantidad mínima requerida. <br> 2. Si ocurre un error en la transacción, el sistema sugiere intentar nuevamente más tarde. |
+| **Rendimiento**           | Paso 4 - 8 segundos                                                                                                                                                          |
+| **Frecuencia esperada**   | 15 veces/día                                                                                                                                                                 |
+| **Estabilidad**           | Media                                                                                                                                                                         |
+| **Comentarios**           | Se espera que los usuarios frecuentes utilicen esta opción con mayor regularidad.                                                                                           |
+
+### Caso de Uso: Monitoreo de Recompensas por Referidos en la Plataforma de Pedidos Web 3.0
+
+| **Campo**                 | **Descripción**                                                                                                                                                               |
+|---------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Código**                | RF–04 Monitoreo de recompensas por referidos                                                                                                                                  |
+| **Objetivos asociados**   | • OBJ–05 Aumentar la base de usuarios mediante referidos                                                                                                                      |
+| **Requisitos asociados**  | • RI–04 Administración de referidos y recompensas                                                                                                                             |
+| **Descripción**           | El sistema permite a los usuarios realizar seguimiento de las recompensas ganadas al invitar a nuevos usuarios, fomentando la participación en el sistema de referidos de la plataforma. |
+| **Precondición**          | El usuario ha invitado a otros usuarios y estos han completado su registro.                                                                                                   |
+| **Secuencia Normal**      | 1. El usuario accede a la sección de referidos para revisar su historial de recompensas. <br> 2. El sistema muestra la cantidad de tokens obtenidos por cada usuario referido. <br> 3. El usuario puede canjear o utilizar sus recompensas acumuladas en la plataforma. |
+| **Postcondición**         | El usuario obtiene visibilidad sobre sus recompensas y puede gestionarlas en su cuenta.                                                                                       |
+| **Excepciones**           | 1. Si no se registra actividad reciente en el sistema de referidos, el sistema muestra un mensaje informativo al usuario. <br> 2. Si ocurre un error en la consulta de recompensas, el sistema notifica al usuario y sugiere intentar nuevamente más tarde. |
+| **Rendimiento**           | Paso 3 - 5 segundos                                                                                                                                                          |
+| **Frecuencia esperada**   | 10 veces/día                                                                                                                                                                 |
+| **Estabilidad**           | Alta                                                                                                                                                                         |
+| **Comentarios**           | Se espera que este módulo incentive la actividad en la plataforma mediante el sistema de recompensas.                                                                        |
