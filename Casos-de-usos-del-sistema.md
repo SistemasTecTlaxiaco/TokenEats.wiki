@@ -2,7 +2,7 @@
 
 | **Campo**                 | **Descripción**                                                                                                                                                               |
 |---------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **Código**                | RF–01 Registro de usuario en la plataforma de pedidos Web 3.0                                                                                                                |
+| **Código**                | RF–01 Registro de usuario en la plataforma TokenEats                                                                                                                |
 | **Objetivos asociados**   | • OBJ–02 Gestionar los usuarios de la plataforma                                                                                                                             |
 | **Requisitos asociados**  | • RI–01 Almacenamiento de información de usuarios                                                                                                                            |
 | **Descripción**           | El sistema permite el registro seguro y descentralizado de nuevos usuarios en la plataforma Web 3.0, garantizando privacidad y almacenamiento de datos en blockchain.       |
@@ -19,7 +19,7 @@
 
 | **Campo**                 | **Descripción**                                                                                                                                                               |
 |---------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **Código**                | RF–02 Realización de pedido en la plataforma de pedidos Web 3.0                                                                                                            |
+| **Código**                | RF–02 Realización de pedido en la plataforma TokenEats                                                                                                            |
 | **Objetivos asociados**   | • OBJ–01 Facilitar la realización de pedidos de comida en línea                                                                                                             |
 | **Requisitos asociados**  | • RI–02 Sistema de pedidos en línea                                                                                                                                         |
 | **Descripción**           | El sistema permite que los usuarios realicen pedidos de comida de manera descentralizada, con opciones de pago en tokens o criptomonedas y seguimiento en tiempo real.      |
