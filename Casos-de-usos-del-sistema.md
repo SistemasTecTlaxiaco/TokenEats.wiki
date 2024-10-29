@@ -15,7 +15,7 @@
 | **Estabilidad**           | Alta                                                                                                                                                                         |
 | **Comentarios**           | Se espera un incremento en la frecuencia con el crecimiento de la plataforma.                                                                                               |
 
-### Realización de Pedido en la Plataforma de Pedidos Web 3.0
+### Realización de Pedido en la Plataforma TokenEats
 
 | **Campo**                 | **Descripción**                                                                                                                                                               |
 |---------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
