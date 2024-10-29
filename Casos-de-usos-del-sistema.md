@@ -33,7 +33,7 @@
 | **Comentarios**           | Se espera un aumento en el uso del sistema a medida que se amplían las opciones de comida y se mejora la experiencia del usuario.                                           |
 
 
-### Canjear Tokens por Descuentos en la Plataforma de Pedidos Web 3.0
+### Canjear Tokens por Descuentos en la Plataforma TokenEats
 
 | **Campo**                 | **Descripción**                                                                                                                                                               |
 |---------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
