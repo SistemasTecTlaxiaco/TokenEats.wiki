@@ -35,7 +35,7 @@
 | **Secuencia Normal**     | **Paso** | **Acción**                                                                              |
 |                          | 1       | El usuario selecciona productos de la lista y los añade a su carrito de compras.         |
 |                          | 2       | El usuario revisa el carrito y procede a realizar el pedido.                             |
-|                          | 3       | El sistema solicita la confirmación del pedido y la dirección de entrega.               |
+|                          | 3       | El sistema solicita la confirmación del pedido y la dirección de entrega.                |
 |                          | 4       | El usuario confirma los detalles y envía el pedido.                                      |
 |                          | 5       | El sistema almacena el pedido en la blockchain, emitiendo una transacción de confirmación. |
 |                          | 6       | El usuario recibe una notificación de confirmación junto con los detalles del pedido y los tokens acumulados. |
