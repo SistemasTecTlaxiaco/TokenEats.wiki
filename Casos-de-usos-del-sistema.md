@@ -50,7 +50,7 @@
 | **Estabilidad**           | Media                                                                                                                                                                         |
 | **Comentarios**           | Se espera que los usuarios frecuentes utilicen esta opción con mayor regularidad.                                                                                           |
 
-### Monitoreo de Recompensas por Referidos en la Plataforma de Pedidos Web 3.0
+### Monitoreo de Recompensas por Referidos en la Plataforma TokenEats
 
 | **Campo**                 | **Descripción**                                                                                                                                                               |
 |---------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
