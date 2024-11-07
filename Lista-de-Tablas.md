@@ -1,4 +1,4 @@
-##LISTA DE TABLAS.
+## LISTA DE TABLAS.
 | **N°** | **Descripción**                                         |
 |--------|---------------------------------------------------------|
 | 1      | Gestionar los pedidos de comida                         |
